@@ -36,6 +36,12 @@
 - **[zoomfilter.py](https://github.com/tteletubby/zoomfilter.py)** — OpenCV video filter: Instagram-style dark aesthetic and zoom blur
 - **[dedup-images](https://github.com/tteletubby/dedup-images)** — MD5 duplicate-image finder and remover
 
+### ✦ countdown
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/tteletubby/tteletubby/output/countdown.svg" alt="countdown to the next season, christmas and new year" />
+</p>
+
 ### ✦ contributions
 
 <p align="center">

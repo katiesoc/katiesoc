@@ -26,6 +26,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: render countdown
+        run: python3 .github/scripts/countdown.py dist/countdown.svg
+
       - name: push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
