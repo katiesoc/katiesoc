@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=30&duration=3600&pause=900&color=C97C2F&center=true&vCenter=true&width=720&height=100&lines=Katie;Signals+Intelligence+%26+Threat+Intelligence;Self-hosting+%C2%B7+Data+visualization+%C2%B7+Parsing" alt="Katie — Signals Intelligence & Threat Intelligence" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3600&pause=900&color=39D353&background=000000&center=true&vCenter=true&width=900&height=90&lines=Katie;Signals+Intelligence+%26+Threat+Intelligence;Self-hosting+%C2%B7+Data+visualization+%C2%B7+Parsing" alt="Katie — Signals Intelligence & Threat Intelligence" />
 
 <sub>quiet tools for noisy signals</sub>
 
@@ -34,11 +34,9 @@
 ### ✦ selected work
 
 - **[NAS-Player](https://github.com/tteletubby/NAS-Player)** — a single-file music library for NAS and local folders: search, 10-band EQ, reverb, stereo width and an HRTF 8D rotation
-- **[KiwiSDR_Scanner](https://github.com/tteletubby/KiwiSDR_Scanner)** · **[WebSDR_Scanner](https://github.com/tteletubby/WebSDR_Scanner)** — Python scanners for KiwiSDR and WebSDR receivers
-- **[slimctl](https://github.com/tteletubby/slimctl)** — ADB scripts that debloat Android phones, no root required
+- **[slimctl](https://github.com/tteletubby/slimctl)** — ADB scripts that debloat the Samsung Galaxy S22, no root required
 - **[zoomfilter.py](https://github.com/tteletubby/zoomfilter.py)** — OpenCV video filter: Instagram-style dark aesthetic and zoom blur
 - **[dedup-images](https://github.com/tteletubby/dedup-images)** — MD5 duplicate-image finder and remover
-- **[PMR446](https://github.com/tteletubby/PMR446)** — Baofeng BF-888S image for PMR446 channels
 
 ### ✦ contributions
 
