@@ -1,8 +1,8 @@
 name: countdown
 
 on:
-  schedule:
-    - cron: "13,43 * * * *"
+  # the 30-min refresh runs on the phone (tmux window "mainpage-countdown",
+  # at :07 and :37 UTC); this workflow only renders on demand / on changes.
   workflow_dispatch:
   push:
     branches: [main]
