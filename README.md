@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3600&pause=900&color=39D353&background=000000&center=true&vCenter=true&width=900&height=90&lines=Katie;Signals+Intelligence+%26+Threat+Intelligence;Self-hosting+%C2%B7+Data+visualization+%C2%B7+Parsing" alt="Katie — Signals Intelligence & Threat Intelligence" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3600&pause=900&color=39D353&background=000000&center=true&vCenter=true&width=900&height=90&lines=Katie;Signals+Intelligence+%26+Threat+Intelligence;Self-Hosting+%C2%B7+Data+Visualization+%C2%B7+Parsing" alt="Katie — Signals Intelligence & Threat Intelligence" />
+
+<sub>quiet tools for noisy signals</sub>
 
 </div>
 
@@ -9,7 +11,7 @@
 <table align="center">
   <tr><td align="right"><code>name</code></td><td align="left">Katie</td></tr>
   <tr><td align="right"><code>work</code></td><td align="left">Signals Intelligence &amp; Threat Intelligence</td></tr>
-  <tr><td align="right"><code>interests</code></td><td align="left">self-hosting · data visualization · parsing</td></tr>
+  <tr><td align="right"><code>interests</code></td><td align="left">Self-Hosting · Data Visualization · Parsing</td></tr>
 </table>
 
 ---
