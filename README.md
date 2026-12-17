@@ -2,8 +2,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3600&pause=900&color=39D353&background=000000&center=true&vCenter=true&width=900&height=90&lines=Katie;Signals+Intelligence+%26+Threat+Intelligence;Self-Hosting+%C2%B7+Data+Visualization+%C2%B7+Parsing" alt="Katie — Signals Intelligence & Threat Intelligence" />
 
-<sub>quiet tools for noisy signals</sub>
-
 </div>
 
 ---
