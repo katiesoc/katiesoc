@@ -8,11 +8,11 @@
 
 ---
 
-<p align="center">
-  <code>name</code>&ensp;Katie<br>
-  <code>work</code>&ensp;Signals Intelligence &amp; Threat Intelligence<br>
-  <code>interests</code>&ensp;self-hosting · data visualization · parsing
-</p>
+<table align="center">
+  <tr><td align="right"><code>name</code></td><td align="left">Katie</td></tr>
+  <tr><td align="right"><code>work</code></td><td align="left">Signals Intelligence &amp; Threat Intelligence</td></tr>
+  <tr><td align="right"><code>interests</code></td><td align="left">self-hosting · data visualization · parsing</td></tr>
+</table>
 
 ---
 
