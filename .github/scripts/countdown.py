@@ -6,6 +6,7 @@ The workflow re-runs this every 30 minutes and commits the result to the
 `output` branch, so the numbers stay fresh on the profile README.
 """
 import math
+import os
 import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -138,6 +139,9 @@ def main() -> None:
     if len(sys.argv) > 2:  # fixed timestamp for testing: ISO 8601
         now = datetime.fromisoformat(sys.argv[2]).astimezone(timezone.utc)
     svg = render(now)
+    parent = os.path.dirname(out)
+    if parent:
+        os.makedirs(parent, exist_ok=True)
     with open(out, "w", encoding="utf-8") as fh:
         fh.write(svg)
     print(f"wrote {out} ({len(svg)} bytes)")
