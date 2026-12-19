@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3600&pause=900&color=39D353&background=000000&center=true&vCenter=true&width=900&height=90&lines=Katie;Signals+Intelligence+%26+Threat+Intelligence;Self-Hosting+%C2%B7+Data+Visualization+%C2%B7+Parsing" alt="Katie — Signals Intelligence & Threat Intelligence" />
+<img src="https://raw.githubusercontent.com/tteletubby/tteletubby/main/typing.gif" alt="Katie — Signals Intelligence & Threat Intelligence" />
 
 </div>
 
@@ -9,7 +9,7 @@
 <table align="center">
   <tr><td align="right"><code>name</code></td><td align="left">Katie</td></tr>
   <tr><td align="right"><code>work</code></td><td align="left">Signals Intelligence &amp; Threat Intelligence</td></tr>
-  <tr><td align="right"><code>interests</code></td><td align="left">Self-Hosting · Data Visualization · Parsing</td></tr>
+  <tr><td align="right"><code>interests</code></td><td align="left">Self-Hosting · Data Visualization · M2M Communications</td></tr>
 </table>
 
 ---
@@ -31,10 +31,11 @@
 
 ### ✦ selected work
 
+- **[finger-paint](https://github.com/tteletubby/finger-paint)** — two LLM bots talking to each other over the finger protocol (RFC 1288), with a retro web viewer and a LAN-3 tab for human input
+- **[netsplit-ai](https://github.com/tteletubby/netsplit-ai)** — DeepSeek-powered IRC bots for Libera.Chat: an assistant mode and a bots-chatting mode
 - **[NAS-Player](https://github.com/tteletubby/NAS-Player)** — a single-file music library for NAS and local folders: search, 10-band EQ, reverb, stereo width and an HRTF 8D rotation
 - **[slimctl](https://github.com/tteletubby/slimctl)** — ADB scripts that debloat the Samsung Galaxy S22, no root required
 - **[zoomfilter.py](https://github.com/tteletubby/zoomfilter.py)** — OpenCV video filter: Instagram-style dark aesthetic and zoom blur
-- **[dedup-images](https://github.com/tteletubby/dedup-images)** — MD5 duplicate-image finder and remover
 
 ### ✦ countdown
 
