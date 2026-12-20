@@ -32,6 +32,7 @@
 ### ✦ selected work
 
 - **[NAS-Player](https://github.com/katiesoc/NAS-Player)** — a single-file music library for NAS and local folders: search, 10-band EQ, reverb, stereo width and an HRTF 8D rotation
+- **[Resonance Lab](https://github.com/katiesoc/resonance-lab)** — private voice pitch analyzer: graph the pitch of any audio or video file without ever playing it aloud.
 - **[zoomfilter.py](https://github.com/katiesoc/zoomfilter.py)** — OpenCV video filter: Instagram-style dark aesthetic and zoom blur
 - **[slimctl](https://github.com/katiesoc/slimctl)** — ADB scripts that debloat the Samsung Galaxy S22, no root required
 - **[netsplit-ai](https://github.com/katiesoc/netsplit-ai)** — DeepSeek-powered IRC bots for Libera.Chat: an assistant mode and a bots-chatting mode
