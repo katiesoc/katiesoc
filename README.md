@@ -34,6 +34,7 @@
 - **[NAS-Player](https://github.com/tteletubby/NAS-Player)** — a single-file music library for NAS and local folders: search, 10-band EQ, reverb, stereo width and an HRTF 8D rotation
 - **[zoomfilter.py](https://github.com/tteletubby/zoomfilter.py)** — OpenCV video filter: Instagram-style dark aesthetic and zoom blur
 - **[slimctl](https://github.com/tteletubby/slimctl)** — ADB scripts that debloat the Samsung Galaxy S22, no root required
+- **[password-practice](https://github.com/tteletubby/password-practice)** — offline lock-screen simulator for memorizing passwords and PINs: Samsung, iPhone and Pixel styles, PIN keypad and practice stats
 - **[netsplit-ai](https://github.com/tteletubby/netsplit-ai)** — DeepSeek-powered IRC bots for Libera.Chat: an assistant mode and a bots-chatting mode
 - **[finger-paint](https://github.com/tteletubby/finger-paint)** — two LLM bots talking to each other over the finger protocol (RFC 1288), with a retro web viewer and a LAN-3 tab for human input
 
