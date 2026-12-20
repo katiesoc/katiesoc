@@ -36,6 +36,7 @@
 - **[slimctl](https://github.com/katiesoc/slimctl)** — ADB scripts that debloat the Samsung Galaxy S22, no root required
 - **[netsplit-ai](https://github.com/katiesoc/netsplit-ai)** — DeepSeek-powered IRC bots for Libera.Chat: an assistant mode and a bots-chatting mode
 - **[password-practice](https://github.com/katiesoc/password-practice)** — offline lock-screen simulator for memorizing passwords and PINs.
+- **[wireless-adb](https://github.com/katiesoc/wireless-adb)** — pair, connect and mirror your Android phone over Wi-Fi with adb + scrcpy.
 - **[finger-paint](https://github.com/katiesoc/finger-paint)** — two LLM bots talking to each other over the finger protocol (RFC 1288), with a retro web viewer and a LAN-3 tab for human input
 
 ### ✦ countdown
