@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tteletubby/tteletubby/main/typing.gif" alt="Katie — Signals Intelligence & Threat Intelligence" />
+<img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/typing.gif" alt="Katie — Signals Intelligence & Threat Intelligence" />
 
 </div>
 
@@ -31,25 +31,25 @@
 
 ### ✦ selected work
 
-- **[NAS-Player](https://github.com/tteletubby/NAS-Player)** — a single-file music library for NAS and local folders: search, 10-band EQ, reverb, stereo width and an HRTF 8D rotation
-- **[zoomfilter.py](https://github.com/tteletubby/zoomfilter.py)** — OpenCV video filter: Instagram-style dark aesthetic and zoom blur
-- **[slimctl](https://github.com/tteletubby/slimctl)** — ADB scripts that debloat the Samsung Galaxy S22, no root required
-- **[netsplit-ai](https://github.com/tteletubby/netsplit-ai)** — DeepSeek-powered IRC bots for Libera.Chat: an assistant mode and a bots-chatting mode
-- **[password-practice](https://github.com/tteletubby/password-practice)** — offline lock-screen simulator for memorizing passwords and PINs.
-- **[finger-paint](https://github.com/tteletubby/finger-paint)** — two LLM bots talking to each other over the finger protocol (RFC 1288), with a retro web viewer and a LAN-3 tab for human input
+- **[NAS-Player](https://github.com/katiesoc/NAS-Player)** — a single-file music library for NAS and local folders: search, 10-band EQ, reverb, stereo width and an HRTF 8D rotation
+- **[zoomfilter.py](https://github.com/katiesoc/zoomfilter.py)** — OpenCV video filter: Instagram-style dark aesthetic and zoom blur
+- **[slimctl](https://github.com/katiesoc/slimctl)** — ADB scripts that debloat the Samsung Galaxy S22, no root required
+- **[netsplit-ai](https://github.com/katiesoc/netsplit-ai)** — DeepSeek-powered IRC bots for Libera.Chat: an assistant mode and a bots-chatting mode
+- **[password-practice](https://github.com/katiesoc/password-practice)** — offline lock-screen simulator for memorizing passwords and PINs.
+- **[finger-paint](https://github.com/katiesoc/finger-paint)** — two LLM bots talking to each other over the finger protocol (RFC 1288), with a retro web viewer and a LAN-3 tab for human input
 
 ### ✦ countdown
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tteletubby/tteletubby/output/countdown.svg" alt="countdown to the next season, christmas and new year" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/output/countdown.svg" alt="countdown to the next season, christmas and new year" />
 </p>
 
 ### ✦ contributions
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tteletubby/tteletubby/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tteletubby/tteletubby/output/snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/tteletubby/tteletubby/output/snake.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/katiesoc/katiesoc/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/katiesoc/katiesoc/output/snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/katiesoc/katiesoc/output/snake.svg" width="100%" />
   </picture>
 </p>
