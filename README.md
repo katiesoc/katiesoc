@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/typing.gif" alt="Katie — Signals Intelligence & Threat Intelligence" />
+<img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/typing.gif" alt="Katie — Cyberintelligence & Threat Intelligence" />
 
 </div>
 
@@ -8,7 +8,7 @@
 
 <table align="center">
   <tr><td align="right"><code>name</code></td><td align="left">Katie</td></tr>
-  <tr><td align="right"><code>work</code></td><td align="left">Signals Intelligence &amp; Threat Intelligence</td></tr>
+  <tr><td align="right"><code>work</code></td><td align="left">Cyberintelligence &amp; Threat Intelligence</td></tr>
   <tr><td align="right"><code>interests</code></td><td align="left">Self-Hosting · Data Visualization · M2M Communications</td></tr>
 </table>
 
