@@ -17,16 +17,16 @@
 ### ✦ toolkit
 
 <p>
-  <img src="https://img.shields.io/badge/Python-1c1c1c?style=flat-square&logo=python&logoColor=E8A045" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-1c1c1c?style=flat-square&logo=cplusplus&logoColor=E8A045" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-1c1c1c?style=flat-square&logo=javascript&logoColor=E8A045" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-1c1c1c?style=flat-square&logo=html5&logoColor=E8A045" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1c1c1c?style=flat-square&logo=css3&logoColor=E8A045" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bash-1c1c1c?style=flat-square&logo=gnubash&logoColor=E8A045" alt="Bash" />
-  <img src="https://img.shields.io/badge/Linux-1c1c1c?style=flat-square&logo=linux&logoColor=E8A045" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-1c1c1c?style=flat-square&logo=git&logoColor=E8A045" alt="Git" />
-  <img src="https://img.shields.io/badge/OpenCV-1c1c1c?style=flat-square&logo=opencv&logoColor=E8A045" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Android-1c1c1c?style=flat-square&logo=android&logoColor=E8A045" alt="Android" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/python.svg" alt="Python" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/cpp.svg" alt="C++" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/javascript.svg" alt="JavaScript" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/html5.svg" alt="HTML5" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/css3.svg" alt="CSS3" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/bash.svg" alt="Bash" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/linux.svg" alt="Linux" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/git.svg" alt="Git" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/opencv.svg" alt="OpenCV" />
+  <img src="https://raw.githubusercontent.com/katiesoc/katiesoc/main/toolkit/android.svg" alt="Android" />
 </p>
 
 ### ✦ selected work
