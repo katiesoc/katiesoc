@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="132" viewBox="0 0 540 132" role="img" aria-label="countdown: spring equinox in 84d 05h 47m; christmas in 363d 09h 22m; new year in 5d 09h 22m">
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="132" viewBox="0 0 540 132" role="img" aria-label="countdown: spring equinox in 84d 05h 17m; christmas in 363d 08h 52m; new year in 5d 08h 52m">
 <rect x="0.5" y="0.5" width="539" height="131" rx="12" fill="#000000" stroke="#30363d"/>
 <g font-family="'DejaVu Sans Mono', 'Liberation Mono', Menlo, Consolas, monospace" text-anchor="middle">
-<text x="270.0" y="38" font-size="15" fill="#8b949e"><tspan fill="#E8A045">spring equinox</tspan> in <tspan fill="#39D353">84d 05h 47m</tspan></text>
-<text x="270.0" y="66" font-size="15" fill="#8b949e"><tspan fill="#E8A045">christmas</tspan> in <tspan fill="#39D353">363d 09h 22m</tspan></text>
-<text x="270.0" y="94" font-size="15" fill="#8b949e"><tspan fill="#E8A045">new year</tspan> in <tspan fill="#39D353">5d 09h 22m</tspan></text>
-<text x="270.0" y="116" font-size="10.5" fill="#6e7681">updated 26 Dec 2026, 14:37 UTC · refreshes every 30 min</text>
+<text x="270.0" y="38" font-size="15" fill="#8b949e"><tspan fill="#E8A045">spring equinox</tspan> in <tspan fill="#39D353">84d 05h 17m</tspan></text>
+<text x="270.0" y="66" font-size="15" fill="#8b949e"><tspan fill="#E8A045">christmas</tspan> in <tspan fill="#39D353">363d 08h 52m</tspan></text>
+<text x="270.0" y="94" font-size="15" fill="#8b949e"><tspan fill="#E8A045">new year</tspan> in <tspan fill="#39D353">5d 08h 52m</tspan></text>
+<text x="270.0" y="116" font-size="10.5" fill="#6e7681">updated 26 Dec 2026, 15:07 UTC · refreshes every 30 min</text>
 </g></svg>
